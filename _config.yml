@@ -1,6 +1,14 @@
 title: Solve with Ari
 description: Breaking down AI engineering, cloud architecture, and real-world builds.
-theme: minima
-url: "https://solvewithari.com"
+url: "https://solvewithari.github.io"
 author: Arijit Paul
 github_username: solvewithAri
+twitter_username: solvewithari
+
+permalink: /:title/
+markdown: kramdown
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
