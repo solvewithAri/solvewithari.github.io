@@ -1,0 +1,22 @@
+source "https://rubygems.org"
+
+# GitHub Pages builds this site with its own pinned gem versions; use the
+# github-pages gem locally so `bundle exec jekyll serve` matches production.
+# No theme gem — layouts are custom, under _layouts/.
+gem "github-pages", group: :jekyll_plugins
+
+group :jekyll_plugins do
+  gem "jekyll-feed"
+  gem "jekyll-seo-tag"
+  gem "jekyll-sitemap"
+end
+
+# Windows/JRuby support, matching GitHub Pages' own Gemfile template.
+platforms :mingw, :x64_mingw, :mswin, :jruby do
+  gem "tzinfo", ">= 1", "< 3"
+  gem "tzinfo-data"
+end
+
+gem "wdm", "~> 0.1.1", :platforms => [:mingw, :x64_mingw]
+
+gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
